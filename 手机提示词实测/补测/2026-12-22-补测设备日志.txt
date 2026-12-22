@@ -1,0 +1,8 @@
+         1797970384.694 29943 29943 I flutter : SG_LATENCY {"attempt":1797970384694327,"stage":"start","elapsed_ms":0,"source":"phone","analysis":"scene","scene_prompt":"default"}
+         1797970385.170 29943 29943 I flutter : SG_LATENCY {"attempt":1797970384694327,"stage":"jpeg_ready","elapsed_ms":475,"jpeg_bytes":172524}
+         1797970396.333 29943 29943 I flutter : SG_LATENCY {"attempt":1797970384694327,"stage":"api_returned","elapsed_ms":11639,"server_ms":9976}
+         1797970397.039 29943 29943 I flutter : SG_LATENCY {"attempt":1797970384694327,"stage":"result_frame","elapsed_ms":12344,"answer_chars":193}
+         1797970465.010 29943 29943 I flutter : SG_LATENCY {"attempt":1797970465010048,"stage":"start","elapsed_ms":0,"source":"phone","analysis":"scene","scene_prompt":"default"}
+         1797970465.385 29943 29943 I flutter : SG_LATENCY {"attempt":1797970465010048,"stage":"jpeg_ready","elapsed_ms":375,"jpeg_bytes":151221}
+         1797970474.440 29943 29943 I flutter : SG_LATENCY {"attempt":1797970465010048,"stage":"api_returned","elapsed_ms":9430,"server_ms":8496}
+         1797970474.649 29943 29943 I flutter : SG_LATENCY {"attempt":1797970465010048,"stage":"result_frame","elapsed_ms":9639,"answer_chars":154}
